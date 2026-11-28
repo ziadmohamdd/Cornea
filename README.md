@@ -3,6 +3,10 @@
 **Team submission for the MTC-AIC4 Kaggle Competition**
 Tracker: [ORTrack](https://github.com/wuyou3474/ORTrack) fine-tuned on aerial UAV datasets.
 
+**[Explore the interactive codebase map →](https://ziadmohamdd.github.io/Cornea/map/)** · [Architecture map section](#architecture-map)
+
+[![Interactive codebase map of Cornea](docs/images/codebase_map.png)](https://ziadmohamdd.github.io/Cornea/map/)
+
 ---
 
 ## Model Checkpoint
