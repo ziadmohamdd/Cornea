@@ -143,6 +143,14 @@ Your `submission_output.csv` will be in the `output/` folder you mounted in Step
 
 ---
 
+## Architecture Map
+
+An interactive map of the codebase, made with [Floorplan](https://github.com/haydenschmitty/floorplan): every subsystem, module and file, with a one-line description and the imports between them.
+
+**[Open the interactive codebase map →](https://ziadmohamdd.github.io/Cornea/map/)**
+
+---
+
 ## Repository Structure
 
 After downloading the dataset and checkpoint, your directory should look like this:
